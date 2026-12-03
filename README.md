@@ -3,8 +3,8 @@
 </p>
 
 <p>
-  <a href="https://dohyuk-centric.github.io/portfolio/"><img src="./assets/link-portfolio.svg" height="56" alt="Portfolio" /></a>
-  <a href="mailto:clzlsdlwhgdk12@gmail.com"><img src="./assets/link-email.svg" height="56" alt="Email" /></a>
+  <a href="https://dohyuk-centric.github.io/portfolio/"><img src="./assets/link-portfolio.svg" height="40" alt="Portfolio" /></a>
+  <a href="mailto:clzlsdlwhgdk12@gmail.com"><img src="./assets/link-email.svg" height="40" alt="Email" /></a>
 </p>
 
 <p>
