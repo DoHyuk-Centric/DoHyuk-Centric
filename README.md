@@ -11,7 +11,7 @@
 
 <br />
   
-💻 Portfoilo  ·  [포트폴리오](https://dohyuk-centric.github.io/frontend-portfolio/)
+💻 Portfoilo  ·  [포트폴리오](https://dohyuk-centric.github.io/portfolio/)
 
 <br />
 
