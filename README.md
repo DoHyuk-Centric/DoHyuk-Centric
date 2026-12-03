@@ -2,7 +2,7 @@
   <a href="https://dohyuk-centric.github.io/portfolio/"><img src="./assets/hero.svg" width="100%" alt="DoHyuk's GitHub" /></a>
 </p>
 
-Email · <a href="mailto:clzlsdlwhgdk12@gmail.com">clzlsdlwhgdk12@gmail.com</a>
+<img src="./assets/icon-email.svg" width="24" height="24" align="center" alt="Email" />&nbsp;<a href="mailto:clzlsdlwhgdk12@gmail.com">clzlsdlwhgdk12@gmail.com</a>
 
 <p>
   <img src="./assets/skills.svg" width="100%" alt="Skills: TypeScript, JavaScript, React, Next.js, Tailwind, Zustand, Supabase, TanStack Query, Playwright" />
